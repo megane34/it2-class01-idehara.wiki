@@ -27,3 +27,6 @@ index.htmlを
 
 #Commit & sync
 リポジトリを入力して、変更をコミットし、同期ボタンを押してください。
+
+#…and you're done!
+ブラウザを起動してに進みます。http：// ユーザ名 .github.io。
